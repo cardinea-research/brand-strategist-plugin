@@ -23,7 +23,6 @@ The six entry points lead to one shared strategist and one continuous conversati
 cardinea-brand-strategist/
 ├── .claude-plugin/       plugin.json: name, version, description
 ├── README.md
-├── .claude-plugin/icon.png  listing icon (1024 px)
 ├── LICENSE               Apache License 2.0
 ├── NOTICE                Cardinea Research credit
 ├── modules.md            the registry of built industry and market files
