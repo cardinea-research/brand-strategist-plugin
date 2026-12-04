@@ -20,37 +20,39 @@ The six entry points lead to one shared strategist and one continuous conversati
 - Assess impact and research: interpret evidence and choose whether more research is worthwhile.
 
 ```
-cardinea-brand-strategist/
-├── .claude-plugin/       plugin.json: name, version, description
+brand-strategist-plugin/          the repository
 ├── README.md
-├── LICENSE               Apache License 2.0
-├── NOTICE                Cardinea Research credit
-├── modules.md            the registry of built industry and market files
-├── skills/               six skills, one folder each, each with SKILL.md
-├── core/
-│   ├── strategist.md     the working contract: steps, load map, route table, re-check list
-│   ├── conversation.md   the interview and the reply shape
-│   ├── guardrails.md     every evidence, money and measurement rule
-│   ├── guardrails-economics.md  money, pilots and costly decisions
-│   ├── guardrails-evidence.md  causes, timing and measurement
-│   ├── voice.md
-│   ├── decisions/        how to use the families, and one file per decision family (14)
-│   │   └── examples/     worked examples for seven families, read on demand
-│   ├── method.md         the always-read method sections
-│   ├── method-strategy.md   strategy patterns, read on demand
-│   ├── sources.md
-│   ├── local-playbook.md
-│   ├── regional-lens.md
-│   ├── working-with-tools.md   how connected tools and uploaded data are treated; what to upload
-│   ├── brief-template.md
-│   └── about-cardinea.md
-├── industries/           one file per built industry
-│   └── reference/        segment maps and trend checklists for two industries, read on demand
-└── markets/              one file per built market, plus the county lookup the registry names
-    └── states/           state rule-route sheets, read on demand
+├── LICENSE                       Apache License 2.0
+├── NOTICE                        Cardinea Research credit
+├── PRIVACY.md
+├── CHANGELOG.md
+└── cardinea-brand-strategist/    the plugin (this folder is what installs)
+    ├── .claude-plugin/           plugin.json: name, version, description
+    ├── NOTICE
+    ├── modules.md                the registry of built industry and market files
+    ├── skills/                   six skills, one folder each, each with SKILL.md
+    ├── core/
+    │   ├── strategist.md         the working contract: steps, load map, route table, re-check list
+    │   ├── conversation.md       the interview and the reply shape
+    │   ├── guardrails.md         every evidence, money and measurement rule
+    │   ├── guardrails-economics.md  money, pilots and costly decisions
+    │   ├── guardrails-evidence.md   causes, timing and measurement
+    │   ├── voice.md
+    │   ├── decisions/            how to use the families, and one file per decision family (14)
+    │   ├── method.md             the always-read method sections
+    │   ├── method-strategy.md    strategy patterns, read on demand
+    │   ├── sources.md
+    │   ├── local-playbook.md
+    │   ├── regional-lens.md
+    │   ├── working-with-tools.md how connected tools and uploaded data are treated; what to upload
+    │   ├── brief-template.md
+    │   └── about-cardinea.md
+    ├── industries/               one file per built industry
+    └── markets/                  one file per built market, plus the county lookup the registry names
+        └── states/               state rule-route sheets, read on demand
 ```
 
-The shared core contains the working contract, interview, judgment, source and voice guidance. Built industry and market files are listed in `modules.md`. Everything else gets the core method and a lighter read. Templates, package checks, provenance and portability notes are authoring files that live in the source repository, not in the installed plugin; they are not strategist instructions.
+The shared core contains the working contract, interview, judgment, source and voice guidance. Built industry and market files are listed in `cardinea-brand-strategist/modules.md`. Paths below are inside that folder. Everything else gets the core method and a lighter read. Templates, package checks, provenance and portability notes are authoring files that live in the source repository, not in the installed plugin; they are not strategist instructions.
 
 ## Setup
 
@@ -98,7 +100,7 @@ The plugin is Markdown instructions and reference files only. It runs no code of
 
 ## Support
 
-Questions, problems or suggestions: info@cardinearesearch.com. Please don't include client or personal information. Changes are listed in `CHANGELOG.md` in this plugin.
+Questions, problems or suggestions: info@cardinearesearch.com. Please don't include client or personal information. Changes are listed in `CHANGELOG.md` in this repository.
 
 ## Who made this
 
