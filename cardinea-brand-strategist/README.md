@@ -10,4 +10,4 @@ Describe the choice in plain language with any context you have, for example: "W
 
 Install from the Claude plugin directory. Enable web search so current facts can be checked. No connector is required. A brand profile is optional: keep it with you and attach or paste it.
 
-Instructions and reference files only (Markdown). No code, no network calls of its own, nothing sent to Cardinea. Licensed under Apache 2.0. Full README, license, privacy note and changelog: https://github.com/cardinea-research/brand-strategist-plugin. Support: info@cardinearesearch.com.
+Instructions and reference files only (Markdown). No code, no network calls of its own, nothing sent to Cardinea. Licensed under Apache 2.0. Full README, license and changelog: [GitHub repository](https://github.com/cardinea-research/brand-strategist-plugin). [Privacy policy](https://www.cardinearesearch.com/plugins/brand-strategist/privacy/), [terms of service](https://www.cardinearesearch.com/plugins/brand-strategist/terms/) and [support](https://www.cardinearesearch.com/plugins/brand-strategist/support/); support email: info@cardinearesearch.com.

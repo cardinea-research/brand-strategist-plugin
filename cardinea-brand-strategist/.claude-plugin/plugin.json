@@ -1,11 +1,17 @@
 {
   "name": "cardinea-brand-strategist",
   "displayName": "Brand Strategist by Cardinea",
-  "version": "0.18.4",
+  "version": "0.18.5",
   "description": "Your resident brand strategist for consumer brands with locations or service areas: six decision skills (diagnose sales, choose positioning, assess markets, evaluate offers, decide media, assess impact) on one shared core, with built industry and market files.",
   "author": {
     "name": "Cardinea Research, Inc."
   },
+  "homepage": "https://www.cardinearesearch.com/plugins/brand-strategist/",
+  "repository": "https://github.com/cardinea-research/brand-strategist-plugin",
+  "documentationUrl": "https://github.com/cardinea-research/brand-strategist-plugin/blob/main/README.md",
+  "privacyPolicyUrl": "https://www.cardinearesearch.com/plugins/brand-strategist/privacy/",
+  "termsOfServiceUrl": "https://www.cardinearesearch.com/plugins/brand-strategist/terms/",
+  "supportUrl": "https://www.cardinearesearch.com/plugins/brand-strategist/support/",
   "license": "Apache-2.0",
   "keywords": [
     "brand-strategy",

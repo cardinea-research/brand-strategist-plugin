@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.18.5 (private build, not yet released)
+
+- Listing links for the Claude plugin directory: homepage, repository, documentation, privacy policy, terms of service and support are now set in plugin.json.
+- The plugin README's links are written as explicit links, so a full stop can no longer become part of a web address.
+- No change to skills, rules, industries or markets.
+
 ## 0.18.4 (private build, not yet released)
 
 - Fits the Claude plugin directory's 500 KiB text limit: the plugin's text went from 653 KiB to under 500 KiB. Every skill, industry, market, rule area and guardrail is kept.
