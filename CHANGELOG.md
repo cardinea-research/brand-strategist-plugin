@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.18.6 (private build, not yet released)
+
+- Removes the plugin icon image. The Claude plugin directory's automatic review refuses images it can't check, and the plugin doesn't need one to work.
+- No change to skills, rules, industries, markets or listing links.
+
 ## 0.18.5 (private build, not yet released)
 
 - Listing links for the Claude plugin directory: homepage, repository, documentation, privacy policy, terms of service and support are now set in plugin.json.
