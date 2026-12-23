@@ -1,6 +1,10 @@
 # Changelog
 
-## 0.19.2
+## 0.19.3
+
+- Rewords the 0.19.2 folder note in plain words, with no file names in it. No other change.
+
+## 0.19.2 (not published)
 
 - Each of the six skills now says where the plugin's shared files are, so Claude opens them on the first try. 0.19.0 had moved that note out of the skill files.
 - No change to advice, rules, industries or markets.
