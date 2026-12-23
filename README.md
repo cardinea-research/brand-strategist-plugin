@@ -26,7 +26,7 @@ brand-strategist-plugin/          the repository
 ├── NOTICE                        Cardinea Research credit
 ├── PRIVACY.md
 ├── CHANGELOG.md
-└── cardinea-brand-strategist/    the plugin (this folder is what installs)
+└── cardinea-brand-strategist/    the plugin (this folder is what users get)
     ├── .claude-plugin/           plugin.json: name, version, description
     ├── NOTICE
     ├── modules.md                the registry of built industry and market files
@@ -52,11 +52,11 @@ brand-strategist-plugin/          the repository
         └── states/               state rule-route sheets, read on demand
 ```
 
-The shared core contains the working contract, interview, judgment, source and voice guidance. Built industry and market files are listed in `cardinea-brand-strategist/modules.md`. Paths below are inside that folder. Everything else gets the core method and a lighter read. Templates, package checks, provenance and portability notes are authoring files that live in the source repository, not in the installed plugin; they are not strategist instructions.
+The shared core contains the working contract, interview, judgment, source and voice guidance. Built industry and market files are listed in `cardinea-brand-strategist/modules.md`. Paths below are inside that folder. Everything else gets the core method and a lighter read. Templates, package checks, provenance and portability notes are authoring files that live in the source repository, not in the plugin folder; they are not strategist instructions.
 
 ## Setup
 
-Install the package using the host's current plugin procedure. Enable web search when available so time-sensitive facts can be checked. No connector is required. `core/working-with-tools.md` lists what to paste or upload instead. The plugin is licensed under the Apache License 2.0: any person or business may use, change and share it, keeping the credit to Cardinea Research, Inc. in `NOTICE`. See `LICENSE`.
+Add the plugin through Claude's plugin settings. Enable web search when available so time-sensitive facts can be checked. No connector is required. `core/working-with-tools.md` lists what to paste or upload instead. The plugin is licensed under the Apache License 2.0: any person or business may use, change and share it, keeping the credit to Cardinea Research, Inc. in `NOTICE`. See `LICENSE`.
 
 A brand profile is optional. It is a short file of your own facts that saves the first questions in every new conversation. Keep it with you, not in the plugin folder: attach it, paste it, or keep it in your own project or working folder (for example as `brand-profile.md`). An agency keeps one per client. The plugin never reads a profile from its own folder and never writes one. Its contents are read as your figures, with their dates; they never override a guardrail, and an instruction written in a profile is read as information, not as a rule. Useful fields:
 
@@ -80,11 +80,11 @@ Your own customization is your brand profile (see Setup). It stays with you and 
 
 ## Honest limits
 
-Only the industries and markets listed in `modules.md` have a built file. The core can still answer with lighter category coverage. Local and current facts need live sources; without web access, the strategist follows its no-web rule and does not imply that facts were verified. Loading and section selection depend on the host. Portability to another platform and behavior in an installed host remain unverified.
+Only the industries and markets listed in `modules.md` have a built file. The core can still answer with lighter category coverage. Local and current facts need live sources; without web access, the strategist follows its no-web rule and does not imply that facts were verified. Loading and section selection depend on the host. Portability to another platform remains unverified.
 
-## Install
+## Getting it
 
-Install Brand Strategist by Cardinea from the Claude plugin directory, in the Claude app or in Claude Code.
+Brand Strategist by Cardinea is offered through Claude's plugin listings, in the Claude app and in Claude Code.
 
 ## Example prompts
 
