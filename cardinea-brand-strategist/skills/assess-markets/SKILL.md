@@ -9,6 +9,8 @@ One of six skills for the same brand strategist; the judgment is in the shared c
 
 ## Read first
 
+Paths below start at the plugin's top folder, two levels up from this skill's folder: the one that holds `core/`, `industries/`, `markets/` and `modules.md`.
+
 1. Every reply, each whole (if a read is cut short, read on before answering): `core/strategist.md`, `core/conversation.md`, `core/guardrails.md`, `core/guardrails-economics.md`, `core/guardrails-evidence.md`, `core/voice.md`, `modules.md`.
 2. Then what `core/strategist.md`, "Load for the decision", says, in its order: the industry file, the market file (before answering, even with no web search), `core/decisions/00-how-to-use.md` and the route table's family. Home families: `core/decisions/01-market-and-trend-read.md`, `core/decisions/11-new-location-entry-and-cannibalization.md`, `core/decisions/13-competitive-response.md`.
 3. `core/method.md`, sections 1, 7, 10 and 11, each in full. `core/method-strategy.md`: section 9, only when the question is whether a trend matters to this brand.

@@ -1,6 +1,11 @@
 # Changelog
 
-## 0.19.1 (private build, not yet released)
+## 0.19.2
+
+- Each of the six skills now says where the plugin's shared files are, so Claude opens them on the first try. 0.19.0 had moved that note out of the skill files.
+- No change to advice, rules, industries or markets.
+
+## 0.19.1 (in Claude's plugin directory since December 22, 2026)
 
 - Corrections from an independent review of 0.19.0: rules the trim had shortened are restored in full (the missing-inputs rule for numbers, counting each cost once, the market file named in every reply, and the "At a glance" read for a market beyond the two-file limit).
 - Fixes two method errors: the loyalty reward test compares everyone offered the reward, whether or not they redeemed, against a holdout not offered it; and the trend read no longer treats timing alone as proof of a cause.
