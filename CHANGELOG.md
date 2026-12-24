@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.20.2 (test build, not published)
+## 0.20.3 (test build, not published)
 
-- Same plugin text as 0.19.1 with a new version number, to check how the directory reads updates.
+- 0.19.1 text with the shared files moved into the shared-strategist skill, to check how the directory reads updates.
 
 ## 0.20.1
 
