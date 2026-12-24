@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.20.0
+
+- Moves the shared files (core, industries, markets and the registry) into a new seventh skill, shared-strategist, so they load in apps that load only skill folders. A free-account chat had found only the skill file.
+- The six skills keep their names and descriptions and now read the shared files from that skill. A single line in core/strategist.md now names where paths start.
+- No change to advice, rules, industries or markets.
+
 ## 0.19.3
 
 - Rewords the 0.19.2 folder note in plain words, with no file names in it. No other change.

@@ -10,7 +10,7 @@ This plugin is for the decision around marketing work: what to do, what it shoul
 
 ## Components
 
-The six entry points lead to one shared strategist and one continuous conversation:
+The six entry points lead to one shared strategist and one continuous conversation. A seventh skill, shared-strategist, holds the shared files the six read; it is not a decision skill of its own:
 
 - Diagnose sales and experience: weigh explanations and the next practical action.
 - Choose positioning and growth occasions: make a choice and its trade-offs clear.
@@ -29,30 +29,34 @@ brand-strategist-plugin/          the repository
 └── cardinea-brand-strategist/    the plugin (this folder is what users get)
     ├── .claude-plugin/           plugin.json: name, version, description
     ├── NOTICE
-    ├── modules.md                the registry of built industry and market files
-    ├── skills/                   six skills, one folder each, each with SKILL.md
-    ├── core/
-    │   ├── strategist.md         the working contract: steps, load map, route table, re-check list
-    │   ├── conversation.md       the interview and the reply shape
-    │   ├── guardrails.md         every evidence, money and measurement rule
-    │   ├── guardrails-economics.md  money, pilots and costly decisions
-    │   ├── guardrails-evidence.md   causes, timing and measurement
-    │   ├── voice.md
-    │   ├── decisions/            how to use the families, and one file per decision family (14)
-    │   ├── method.md             the always-read method sections
-    │   ├── method-strategy.md    strategy patterns, read on demand
-    │   ├── sources.md
-    │   ├── local-playbook.md
-    │   ├── regional-lens.md
-    │   ├── working-with-tools.md how connected tools and uploaded data are treated; what to upload
-    │   ├── brief-template.md
-    │   └── about-cardinea.md
-    ├── industries/               one file per built industry
-    └── markets/                  one file per built market, plus the county lookup the registry names
-        └── states/               state rule-route sheets, read on demand
+    ├── README.md
+    └── skills/
+        ├── diagnose-sales/       one folder per decision skill, each with SKILL.md (six in all)
+        ├── ...
+        └── shared-strategist/    the shared strategist the six skills read, with SKILL.md
+            ├── modules.md        the registry of built industry and market files
+            ├── core/
+            │   ├── strategist.md         the working contract: steps, load map, route table, re-check list
+            │   ├── conversation.md       the interview and the reply shape
+            │   ├── guardrails.md         every evidence, money and measurement rule
+            │   ├── guardrails-economics.md  money, pilots and costly decisions
+            │   ├── guardrails-evidence.md   causes, timing and measurement
+            │   ├── voice.md
+            │   ├── decisions/            how to use the families, and one file per decision family (14)
+            │   ├── method.md             the always-read method sections
+            │   ├── method-strategy.md    strategy patterns, read on demand
+            │   ├── sources.md
+            │   ├── local-playbook.md
+            │   ├── regional-lens.md
+            │   ├── working-with-tools.md how connected tools and uploaded data are treated; what to upload
+            │   ├── brief-template.md
+            │   └── about-cardinea.md
+            ├── industries/               one file per built industry
+            └── markets/                  one file per built market, plus the county lookup the registry names
+                └── states/                   state rule-route sheets, read on demand
 ```
 
-The shared core contains the working contract, interview, judgment, source and voice guidance. Built industry and market files are listed in `cardinea-brand-strategist/modules.md`. Paths below are inside that folder. Everything else gets the core method and a lighter read. Templates, package checks, provenance and portability notes are authoring files that live in the source repository, not in the plugin folder; they are not strategist instructions.
+The shared core contains the working contract, interview, judgment, source and voice guidance. Built industry and market files are listed in `cardinea-brand-strategist/skills/shared-strategist/modules.md`. Paths below are inside that skill's folder, so each skill works where an app loads only skill folders. Everything else gets the core method and a lighter read. Templates, package checks, provenance and portability notes are authoring files that live in the source repository, not in the plugin folder; they are not strategist instructions.
 
 ## Setup
 

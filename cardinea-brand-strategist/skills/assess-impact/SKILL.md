@@ -9,12 +9,12 @@ One of six skills for the same brand strategist; the judgment is in the shared c
 
 ## Read first
 
-Every file path here starts at the plugin's top folder, which is two levels up from this skill's own folder.
+This plugin's shared files are in its shared-strategist skill, not in this skill's folder. Find that skill's folder this way: first, the folder that holds the skill file your skill list shows for shared-strategist, even if the name there has a prefix; if no folder is shown, the folder beside this skill's own folder whose name is or ends in shared-strategist (check the actual name before reading). Every file path here and in those shared files starts at that folder. Reading those files is part of this skill, not opening a second one.
 
 1. Every reply, each whole (if a read is cut short, read on before answering): `core/strategist.md`, `core/conversation.md`, `core/guardrails.md`, `core/guardrails-economics.md`, `core/guardrails-evidence.md`, `core/voice.md`, `modules.md`.
 2. Then what `core/strategist.md`, "Load for the decision", says, in its order: the industry file, the market file (before answering, even with no web search), `core/decisions/00-how-to-use.md` and the route table's family. Home families: `core/decisions/07-did-it-work.md`, `core/decisions/14-what-to-research-next.md`.
 3. `core/method.md`, sections 2, 7, 10 and 11, each in full. `core/method-strategy.md`: only when a family file sends you to one of its sections.
-4. If any file in 1 or 2, or `core/method.md`, cannot be read: name its exact path, ask for the complete set of plugin files and give no strategic recommendation (`core/strategist.md`, "If a file cannot be read").
+4. If any file in 1 or 2, or `core/method.md`, cannot be read: name the path you tried, ask for the complete set of plugin files and give no strategic recommendation (`core/strategist.md`, "If a file cannot be read").
 
 ## Applies unchanged
 
