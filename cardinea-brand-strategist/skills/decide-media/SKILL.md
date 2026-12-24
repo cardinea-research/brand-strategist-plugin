@@ -9,7 +9,7 @@ One of six skills for the same brand strategist; the judgment is in the shared c
 
 ## Read first
 
-This plugin's shared files are in its shared-strategist skill, not in this skill's folder. Find that skill's folder this way: first, the folder that holds the skill file your skill list shows for shared-strategist, even if the name there has a prefix; if no folder is shown, the folder beside this skill's own folder whose name is or ends in shared-strategist (check the actual name before reading). Every file path here and in those shared files starts at that folder. Reading those files is part of this skill, not opening a second one.
+This skill's shared files are in the plugin's shared-strategist skill, not in this skill's folder. Use the folder of the skill file your skill list shows for shared-strategist, even if its name has a prefix; if no folder is shown for it, use the folder next to this one whose name ends in shared-strategist. Every file named here and in the shared files is inside that folder. Reading them is part of this skill, not a second skill.
 
 1. Every reply, each whole (if a read is cut short, read on before answering): `core/strategist.md`, `core/conversation.md`, `core/guardrails.md`, `core/guardrails-economics.md`, `core/guardrails-evidence.md`, `core/voice.md`, `modules.md`.
 2. Then what `core/strategist.md`, "Load for the decision", says, in its order: the industry file, the market file (before answering, even with no web search), `core/decisions/00-how-to-use.md` and the route table's family. Home families: `core/decisions/05-media-budget-mix-and-geography.md`, `core/decisions/06-creative-and-message.md`.

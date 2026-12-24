@@ -5,7 +5,7 @@ description: "Shared reference files for this plugin's six decision skills (diag
 
 # Shared strategist
 
-This folder holds the shared files the plugin's six decision skills read. Every file path in those files starts at this skill's own folder, the one that holds this file.
+This folder holds the shared files the plugin's six decision skills read. Every file named in those files is inside this skill's folder, the one that holds this page.
 
 If one of the six decision skills sent you here, follow that skill's own steps; this page adds nothing to them.
 

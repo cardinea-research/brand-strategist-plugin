@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.20.1
+
+- Shorter, plainer wording for the note in each of the six skills that says where the shared files are. Same rule: read them from the shared-strategist skill's folder.
+- plugin.json keeps only the privacy policy link; the homepage, repository, documentation, terms and support links are removed.
+- No change to advice, rules, industries, markets or file layout.
+
 ## 0.20.0
 
 - Moves the shared files (core, industries, markets and the registry) into a new seventh skill, shared-strategist, so they load in apps that load only skill folders. A free-account chat had found only the skill file.
