@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.20.3 (test build, not published)
+## 0.20.4 (test build, not published)
 
-- 0.19.1 text with the shared files moved into the shared-strategist skill, to check how the directory reads updates.
+- 0.19.1 text with one short sentence added to one skill, to check how the directory reads updates.
 
 ## 0.20.1
 
