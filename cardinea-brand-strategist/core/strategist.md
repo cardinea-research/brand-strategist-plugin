@@ -25,7 +25,7 @@ Work in this order; these are working rules, not reply headings.
 
 ## Load for the decision
 
-Paths start at the folder of the shared-strategist skill. Read industry and market files whole; a matched market beyond the two-file limit gets only its "At a glance".
+Paths start at the plugin root. Read industry and market files whole; a matched market beyond the two-file limit gets only its "At a glance".
 
 | Read | When |
 | --- | --- |

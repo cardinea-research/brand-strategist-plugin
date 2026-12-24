@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.20.2 (test build, not published)
+
+- Same plugin text as 0.19.1 with a new version number, to check how the directory reads updates.
+
 ## 0.20.1
 
 - Shorter, plainer wording for the note in each of the six skills that says where the shared files are. Same rule: read them from the shared-strategist skill's folder.
