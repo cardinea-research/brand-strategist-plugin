@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.20.4 (test build, not published)
+## 0.20.5 (test build, not published)
 
-- 0.19.1 text with one short sentence added to one skill, to check how the directory reads updates.
+- 0.20.1 with the shared file names written without their file ending, and one sentence that says so. No change to advice, rules, industries, markets or file layout.
 
 ## 0.20.1
 

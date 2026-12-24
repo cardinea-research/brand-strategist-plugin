@@ -9,11 +9,13 @@ One of six skills for the same brand strategist; the judgment is in the shared c
 
 ## Read first
 
-1. Every reply, each whole (if a read is cut short, read on before answering): `core/strategist.md`, `core/conversation.md`, `core/guardrails.md`, `core/guardrails-economics.md`, `core/guardrails-evidence.md`, `core/voice.md`, `modules.md`.
-2. Then what `core/strategist.md`, "Load for the decision", says, in its order: the industry file, the market file (before answering, even with no web search), `core/decisions/00-how-to-use.md` and the route table's family. Home families: `core/decisions/03-positioning-and-repositioning.md`, `core/decisions/04-who-and-when-to-grow.md`.
-3. `core/method.md`, sections 1, 2, 7, 10 and 11, plus "Turn analysis into a strategy" whenever positioning is the decision, each in full. `core/method-strategy.md`: one section at a time, only when the choice turns on it: 3 for occasions and entry points, 4 for distinctive assets, 6 for where spend should go.
-4. If any file in 1 or 2, or `core/method.md`, cannot be read: name its exact path, ask for the complete set of plugin files and give no strategic recommendation (`core/strategist.md`, "If a file cannot be read").
+This skill's shared files are in the plugin's shared-strategist skill, not in this skill's folder. Use the folder of the skill file your skill list shows for shared-strategist, even if its name has a prefix; if no folder is shown for it, use the folder next to this one whose name ends in shared-strategist. Every file named here and in the shared files is inside that folder. File names are written without their ending: every one is a Markdown file, so add a dot and the letters md when you open it. Reading them is part of this skill, not a second skill.
+
+1. Every reply, each whole (if a read is cut short, read on before answering): `core/strategist`, `core/conversation`, `core/guardrails`, `core/guardrails-economics`, `core/guardrails-evidence`, `core/voice`, `modules`.
+2. Then what `core/strategist`, "Load for the decision", says, in its order: the industry file, the market file (before answering, even with no web search), `core/decisions/00-how-to-use` and the route table's family. Home families: `core/decisions/03-positioning-and-repositioning`, `core/decisions/04-who-and-when-to-grow`.
+3. `core/method`, sections 1, 2, 7, 10 and 11, plus "Turn analysis into a strategy" whenever positioning is the decision, each in full. `core/method-strategy`: one section at a time, only when the choice turns on it: 3 for occasions and entry points, 4 for distinctive assets, 6 for where spend should go.
+4. If any file in 1 or 2, or `core/method`, cannot be read: name the path you tried, ask for the complete set of plugin files and give no strategic recommendation (`core/strategist`, "If a file cannot be read").
 
 ## Applies unchanged
 
-`core/strategist.md`, whole. From "The re-check list", first here: items 4 and 8.
+`core/strategist`, whole. From "The re-check list", first here: items 4 and 8.
